@@ -1,0 +1,38 @@
+absl-py==2.4.0
+attrs==26.1.0
+certifi==2026.5.20
+cffi==2.0.0
+contourpy @ file:///C:/miniconda3/conda-bld/contourpy_1763643940930/work
+cycler @ file:///C:/Users/task_176606795187315/croot/cycler_1766068055927/work
+flatbuffers==25.12.19
+fonttools @ file:///C:/Users/task_177425651858234/croot/fonttools_1774256593156/work
+joblib @ file:///C:/Users/task_176786803344065/croot/joblib_1767868150240/work
+kiwisolver @ file:///C:/miniconda3/conda-bld/kiwisolver_1764159382796/work
+matplotlib==3.10.9
+mediapipe==0.10.9
+mkl-service==2.5.2
+mkl_fft @ file:///C:/Users/task_177730052050983/croot/mkl_fft_1777300602908/work
+mkl_random @ file:///C:/miniconda3/conda-bld/mkl_random_1761593150425/work
+numpy @ file:///C:/Users/task_178034591057081/croot/numpy_and_numpy_base_1780346079163/work/dist/numpy-2.4.6-cp311-cp311-win_amd64.whl#sha256=9501c2a46e9ccccb98ecbd21aa6a17a625993614e227c6e4cca63c4166c16876
+opencv-contrib-python==4.13.0.92
+opencv-python==4.13.0.92
+packaging==26.0
+pandas @ file:///C:/Users/task_178007176709004/croot/pandas_1780071914522/work
+pillow @ file:///C:/b/abs_b50vowcrzo/croot/pillow_1738010273782/work
+protobuf==3.20.3
+pupil_apriltags==1.0.4.post11
+pycparser==3.0
+pyparsing @ file:///C:/miniconda3/conda-bld/pyparsing_1763973807786/work
+PyQt6==6.11.0
+PyQt6_sip @ file:///C:/Users/task_177582773197733/croot/pyqt-split_1775828393957/work/pyqt_sip
+pyserial==3.5
+python-dateutil @ file:///C:/b/abs_3au_koqnbs/croot/python-dateutil_1716495777160/work
+scikit-learn @ file:///C:/Users/task_177928988864354/croot/scikit-learn_1779289958831/work
+scipy @ file:///C:/Users/task_177627760864069/croot/scipy_1776277716744/work/dist/scipy-1.17.1-cp311-cp311-win_amd64.whl#sha256=1f66ce922ca8c2ce42275b9e9f2edaee63373304c9e7a123c79294e2d50ff230
+seaborn @ file:///C:/b/abs_0bv5x0ucxb/croot/seaborn_1749110315600/work
+sip @ file:///C:/Users/task_177080715348974/croot/sip_1770807597751/work
+six @ file:///C:/b/abs_149wuyuo1o/croot/six_1744271521515/work
+sounddevice==0.5.5
+threadpoolctl @ file:///C:/miniconda3/conda-bld/threadpoolctl_1764361787888/work
+tornado @ file:///C:/Users/task_177430354887534/croot/tornado_1774303656328/work
+tzdata @ file:///home/task_177806041933677/croot/python-tzdata_1778060738968/work
